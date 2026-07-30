@@ -1,0 +1,31 @@
+{
+  "name": "nova-skills",
+  "owner": {
+    "name": "Semisto ASBL",
+    "url": "https://www.semisto.org"
+  },
+  "metadata": {
+    "description": "Les skills de Nova, l'agent IA de Semisto — concevoir, financer et implanter des forêts comestibles à l'échelle d'un territoire.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "nova-core",
+      "source": "./plugins/nova-core",
+      "description": "La méthode, indépendante du pays : lire un territoire par ses quatre fonctions, distinguer le vérifié de l'invérifiable, chiffrer une infrastructure vivante sans oublier son entretien.",
+      "version": "0.1.0",
+      "author": { "name": "Semisto ASBL", "url": "https://www.semisto.org" },
+      "homepage": "https://github.com/semisto-org/nova-skills",
+      "keywords": ["foret-comestible", "agroecologie", "territoire", "commune", "permaculture"]
+    },
+    {
+      "name": "nova-wallonie",
+      "source": "./plugins/nova-wallonie",
+      "description": "Pack régional Wallonie (Belgique) : dispositifs de financement mobilisables par une commune, seuils de marchés publics, calendrier budgétaire et courriers de vérification.",
+      "version": "0.1.0",
+      "author": { "name": "Semisto ASBL", "url": "https://www.semisto.org" },
+      "homepage": "https://github.com/semisto-org/nova-skills",
+      "keywords": ["wallonie", "belgique", "subsides", "commune", "financement"]
+    }
+  ]
+}

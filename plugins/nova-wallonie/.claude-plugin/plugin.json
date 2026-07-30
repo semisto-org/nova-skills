@@ -1,0 +1,12 @@
+{
+  "name": "nova-wallonie",
+  "description": "Pack régional Wallonie : dispositifs de financement communaux, seuils de marchés publics, calendrier budgétaire et courriers de vérification.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Semisto ASBL",
+    "url": "https://www.semisto.org"
+  },
+  "homepage": "https://github.com/semisto-org/nova-skills",
+  "repository": "https://github.com/semisto-org/nova-skills",
+  "license": "MIT"
+}
